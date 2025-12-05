@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python venv
+.venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Node modules / build
+node_modules/
+dist/
+
+# Env files
+bookkeeper/.env
+.env
