@@ -10,6 +10,7 @@ import { AllDocumentsPage } from './pages/AllDocumentsPage';
 import { OtherDocsPage } from './pages/OtherDocsPage';
 import { DocumentDetailPage } from './pages/DocumentDetailPage';
 import { ReviewPage } from './pages/ReviewPage';
+import { SettingsPage } from './pages/SettingsPage';
 
 const AppContent = () => {
   const { currentPath } = useNavigation();
@@ -23,6 +24,7 @@ const AppContent = () => {
     case 'other-docs': return <OtherDocsPage />;
     case 'document-detail': return <DocumentDetailPage />;
     case 'review': return <ReviewPage />;
+    case 'settings': return <SettingsPage />;
     default: return <DashboardPage />;
   }
 };

@@ -1,5 +1,5 @@
 import React, { useEffect, useState, ReactNode } from 'react';
-import { LayoutDashboard, Users, Upload, Files, FileWarning, ChevronRight, ChevronLeft, SunMedium, MoonStar, ClipboardCheck } from 'lucide-react';
+import { LayoutDashboard, Users, Upload, Files, FileWarning, ChevronRight, ChevronLeft, SunMedium, MoonStar, ClipboardCheck, Settings } from 'lucide-react';
 import { useNavigation } from '../../context/navigation';
 
 const SidebarLink = ({ to, icon: Icon, label, collapsed }: { to: string; icon: any; label: string; collapsed: boolean }) => {
@@ -46,6 +46,7 @@ export const SidebarShell = ({ children }: { children: ReactNode }) => {
           <SidebarLink to="documents" icon={Files} label="All Documents" collapsed={collapsed} />
           <SidebarLink to="other-docs" icon={FileWarning} label="Other Docs Review" collapsed={collapsed} />
           <SidebarLink to="review" icon={ClipboardCheck} label="Human Review" collapsed={collapsed} />
+          <SidebarLink to="settings" icon={Settings} label="Settings" collapsed={collapsed} />
         </nav>
         <div className="mt-4 border-t border-slate-800 pt-3">
           <button onClick={() => setDark(d => !d)} className="flex w-full items-center justify-between rounded-2xl bg-slate-800 px-2.5 py-2 text-xs text-slate-200 hover:bg-slate-700">
